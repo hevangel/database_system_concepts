@@ -1,0 +1,250 @@
+[
+  {
+    "id": "01",
+    "title": "Why databases exist",
+    "chapter": 1,
+    "path": "notes/01.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "02",
+    "title": "Relations, keys and algebra",
+    "chapter": 2,
+    "path": "notes/02.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "03",
+    "title": "Writing correct SQL queries",
+    "chapter": 3,
+    "path": "notes/03.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "04",
+    "title": "Combining, constraining and exposing data",
+    "chapter": 4,
+    "path": "notes/04.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "05",
+    "title": "SQL as a programmable interface",
+    "chapter": 5,
+    "path": "notes/05.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "06",
+    "title": "Modeling real-world relationships",
+    "chapter": 6,
+    "path": "notes/06.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "07",
+    "title": "Normalization and dependency reasoning",
+    "chapter": 7,
+    "path": "notes/07.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "08",
+    "title": "Documents, graphs and unusual values",
+    "chapter": 8,
+    "path": "notes/08.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "09",
+    "title": "Building safe database applications",
+    "chapter": 9,
+    "path": "notes/09.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "10",
+    "title": "Large-scale data systems",
+    "chapter": 10,
+    "path": "notes/10.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "11",
+    "title": "Analytical workloads and warehousing",
+    "chapter": 11,
+    "path": "notes/11.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "12",
+    "title": "Physical media and durability",
+    "chapter": 12,
+    "path": "notes/12.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "13",
+    "title": "Pages, records and buffer pools",
+    "chapter": 13,
+    "path": "notes/13.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "14",
+    "title": "Choosing an index",
+    "chapter": 14,
+    "path": "notes/14.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "15",
+    "title": "Executing joins and sorts",
+    "chapter": 15,
+    "path": "notes/15.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "16",
+    "title": "How optimizers choose plans",
+    "chapter": 16,
+    "path": "notes/16.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "17",
+    "title": "Transactions and serializability",
+    "chapter": 17,
+    "path": "notes/17.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "18",
+    "title": "Concurrency protocols",
+    "chapter": 18,
+    "path": "notes/18.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "19",
+    "title": "Crash recovery and logs",
+    "chapter": 19,
+    "path": "notes/19.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "20",
+    "title": "Architectural tradeoffs",
+    "chapter": 20,
+    "path": "notes/20.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "21",
+    "title": "Partitioning and replication",
+    "chapter": 21,
+    "path": "notes/21.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "22",
+    "title": "Distributed query execution",
+    "chapter": 22,
+    "path": "notes/22.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "23",
+    "title": "Distributed commits and agreement",
+    "chapter": 23,
+    "path": "notes/23.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "24",
+    "title": "Specialized indexes and write paths",
+    "chapter": 24,
+    "path": "notes/24.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "25",
+    "title": "Reliable services and evolving schemas",
+    "chapter": 25,
+    "path": "notes/25.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "26",
+    "title": "Tamper evidence and replicated ledgers",
+    "chapter": 26,
+    "path": "notes/26.md",
+    "group": "Core topics"
+  },
+  {
+    "id": "27",
+    "title": "Logic as a query language",
+    "chapter": 27,
+    "path": "notes/27.md",
+    "group": "Online topics"
+  },
+  {
+    "id": "28",
+    "title": "Multivalued and join dependencies",
+    "chapter": 28,
+    "path": "notes/28.md",
+    "group": "Online topics"
+  },
+  {
+    "id": "29",
+    "title": "Object identity and object-relational mapping",
+    "chapter": 29,
+    "path": "notes/29.md",
+    "group": "Online topics"
+  },
+  {
+    "id": "30",
+    "title": "XML and structured document querying",
+    "chapter": 30,
+    "path": "notes/30.md",
+    "group": "Online topics"
+  },
+  {
+    "id": "31",
+    "title": "Text retrieval and ranking",
+    "chapter": 31,
+    "path": "notes/31.md",
+    "group": "Online topics"
+  },
+  {
+    "id": "32",
+    "title": "PostgreSQL as an implementation example",
+    "chapter": 32,
+    "path": "notes/32.md",
+    "group": "Online topics"
+  },
+  {
+    "id": "b01",
+    "title": "Navigational network databases",
+    "path": "notes/b01.md",
+    "group": "Historical supplements"
+  },
+  {
+    "id": "b02",
+    "title": "Hierarchical database systems",
+    "path": "notes/b02.md",
+    "group": "Historical supplements"
+  },
+  {
+    "id": "b03",
+    "title": "Commercial database case studies",
+    "path": "notes/b03.md",
+    "group": "Historical supplements"
+  },
+  {
+    "id": "b04",
+    "title": "From data mining to contemporary analytics",
+    "path": "notes/b04.md",
+    "group": "Historical supplements"
+  }
+]
